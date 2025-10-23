@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./node_modules/swiper/swiper-bundle.min.css">
 </head>
 <body>
     
@@ -19,6 +20,21 @@
         <div class="item"><a href="" >about</a></div>
     </div>
   </nav>
+
+
+
+    <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./image/2381-hero-10-automakers-with-the.webp" alt=""></div>
+      <div class="swiper-slide"><img src="./image/2381-hero-10-automakers-with-the.webp" alt=""></div>
+      <div class="swiper-slide"><img src="./image/2381-hero-10-automakers-with-the.webp" alt=""></div>
+      <div class="swiper-slide"><img src="./image/2381-hero-10-automakers-with-the.webp" alt=""></div>
+
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
 
 <div class="product">
     
@@ -55,14 +71,26 @@
 <a href="">click-more</a>
   </div>
 </div>
+
 </div>
-</div>
+
  
 
 
 
 
-
-
+<script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      pagination: {
+        el: ".swiper-pagination",
+        type: "fraction",
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
 </body>
 </html>
